@@ -1,0 +1,48 @@
+\section{Introducción}
+
+\subsection{1.1 Motivación y Alcance}
+
+Particularmente llamativo resulta el contraste entre la creciente ambición de las misiones espaciales y la persistente dependencia de intervenciones humanas. Mientras nos preparamos para estancias prolongadas en la Luna, Marte y más allá, el modelo tradicional de mantenimiento reactivo se vuelve insostenible. 
+
+El proyecto Autonomous Systems and Operations (ASO) de la NASA refleja claramente esta evolución, buscando reducir drásticamente la carga operativa sobre los equipos en Tierra mediante capacidades autónomas que permitan a los sistemas espaciales detectar, diagnosticar y corregir anomalías sin intervención constante \cite{NASA_ASO2026}. 
+
+Este trabajo se centra precisamente en esa brecha. Examina cómo el mantenimiento autónomo puede extender la vida útil de activos críticos y minimizar riesgos operativos en escenarios donde una llamada de auxilio tardaría minutos, horas o incluso días en recibir respuesta.
+
+\subsection{1.2 Desafíos en Entornos Remotos}
+
+Uno de los desafíos persistentes al analizar operaciones en espacio profundo radica en la combinación letal de distancia, aislamiento y complejidad técnica. Lejos de la órbita terrestre baja, los retardos de comunicación convierten cualquier fallo en un evento potencialmente crítico.
+
+\begin{table}[t]
+\centering
+\caption{Retardos de comunicación típicos en diferentes entornos espaciales}
+\label{tab:retardos_comunicacion}
+\begin{tabular}{lc}
+\hline
+\textbf{Entorno} & \textbf{Retardo de ida y vuelta (min)} \\
+\hline
+LEO & $<$0.003 \\
+Luna & 2.5 \\
+Marte (promedio) & 14--28 \\
+Cinturón de asteroides & $>$30 \\
+\hline
+\end{tabular}
+\end{table}
+
+Resulta revelador observar cómo estas limitaciones transforman el mantenimiento tradicional en una tarea prohibitiva. Estudios recientes sobre hábitats autosuficientes destacan la necesidad imperiosa de pasar de enfoques reactivos a sistemas capaces de gestionar su propia salud de forma autónoma, integrando monitoreo continuo, pronóstico de fallos y acciones correctivas locales \cite{Zaccarine2024}. 
+
+En muchos casos estudiados, no obstante, cabe matizar que la autonomía absoluta sigue siendo un objetivo aspiracional. La mayoría de arquitecturas actuales operan en niveles intermedios, donde la supervisión humana sigue siendo indispensable para decisiones de alto riesgo.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig1.png}
+\caption{Comparación conceptual entre mantenimiento basado en intervenciones humanas y estrategias de mantenimiento autónomo en misiones remotas, destacando diferencias en tiempo de respuesta, costo operativo y vida útil del sistema.}
+\label{fig:comparacion_mantenimiento}
+\end{figure}
+
+\subsection{1.3 Objetivos del Trabajo}
+
+Resulta revelador observar cómo la convergencia de tecnologías como los gemelos digitales, el aprendizaje federado y la robótica autónoma está redefiniendo las posibilidades operativas. Este artículo busca, en primer lugar, contextualizar la necesidad crítica de mantenimiento autónomo en misiones espaciales remotas y sus implicaciones en fiabilidad y sostenibilidad. 
+
+En segundo lugar, revisar el estado del arte en Prognostics and Health Management (PHM) aplicado a sistemas espaciales. Finalmente, proponer una arquitectura integrada que combine sensores inteligentes, modelos predictivos y toma de decisiones autónoma con el fin de reducir intervenciones humanas y extender significativamente la vida útil de los activos.
+
+Lejos de presentar una solución definitiva, el presente trabajo establece fundamentos técnicos sólidos y señala caminos prometedores para futuras implementaciones en misiones de exploración profunda.

@@ -1,0 +1,49 @@
+\section{Propuesta de Arquitectura para Mantenimiento Autónomo}
+
+\subsection{4.1 Diseño Basado en DSA y PLEXIL}
+
+Particularmente llamativo resulta el potencial que surge cuando se combinan frameworks de autonomía probados de la NASA. La arquitectura propuesta toma como base el Distributed Systems Architecture (DSA) y el lenguaje PLEXIL para orquestar comportamientos autónomos de forma estructurada y verificable \cite{NASA_ASO2026}.
+
+DSA proporciona la infraestructura de comunicación y coordinación entre agentes distribuidos, mientras que PLEXIL permite definir planes de ejecución reactivos y adaptativos. Esta combinación habilita al sistema para responder dinámicamente a hallazgos de PHM sin requerir intervención terrestre en la mayoría de escenarios.
+
+El diseño modular organiza los componentes en capas: percepción, razonamiento, planificación y ejecución. Esta separación facilita la verificación formal y la escalabilidad hacia diferentes plataformas, desde rovers hasta hábitats permanentes.
+
+\subsection{4.2 Módulos de Diagnóstico y Pronóstico}
+
+Uno de los desafíos persistentes al construir sistemas autónomos radica en dotarles de capacidad real de autoconocimiento. Los módulos centrales de la arquitectura incorporan algoritmos híbridos de diagnóstico que fusionan modelos basados en física con técnicas de machine learning.
+
+El módulo de pronóstico estima la Remaining Useful Life (RUL) de componentes críticos utilizando datos en tiempo real del gemelo digital. Implementa tanto enfoques basados en datos históricos como actualizaciones en línea que refinan las predicciones según condiciones operativas específicas.
+
+Esta capa procesa información de sensores embebidos y genera alertas tempranas con niveles de confianza asociados, permitiendo al sistema priorizar acciones preventivas antes de que una degradación menor evolucione hacia un fallo catastrófico.
+
+\subsection{4.3 Integración con Sistemas de Control}
+
+Resulta revelador observar cómo la verdadera autonomía emerge de la integración estrecha entre PHM y los sistemas de control de la misión. La arquitectura propuesta conecta directamente los módulos de mantenimiento con actuadores y manipuladores robóticos, cerrando el ciclo percepción-acción de forma autónoma.
+
+Revisiones recientes de manipuladores robóticos para On-Orbit Servicing destacan avances significativos en destreza y autonomía que hacen viable esta integración \cite{Fallahiarezoodar2025}. La propuesta emplea interfaces estandarizadas que permiten al sistema PHM solicitar y coordinar tareas de reparación, lubricación o reemplazo de componentes sin supervisión humana constante.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig3.png}
+\caption{Diagrama de bloques de la arquitectura propuesta para mantenimiento autónomo, mostrando las capas de DSA, PLEXIL, módulos PHM, gemelo digital y su integración con sistemas de control y robótica.}
+\label{fig:arquitectura_propuesta}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Especificaciones funcionales principales de la arquitectura propuesta}
+\label{tab:especificaciones}
+\begin{tabular}{lc}
+\hline
+\textbf{Componente} & \textbf{Característica clave} \\
+\hline
+Nivel de Autonomía & E3-E4 (NASA) \\
+Latencia de Decisión & $<$5 segundos (edge) \\
+Precisión Pronóstico RUL & $>$85\% a 30 días \\
+Integración Robótica & Manipuladores OOS compatibles \\
+Escalabilidad & Rovers, satélites y hábitats \\
+\hline
+\end{tabular}
+\end{table}
+
+La integración propuesta no solo reduce intervenciones humanas, sino que establece un marco coherente donde el mantenimiento deja de ser una actividad aislada para convertirse en una función intrínseca de la operación de la misión.

@@ -1,0 +1,41 @@
+\section{Antecedentes y Estado del Arte}
+
+\subsection{2.1 Conceptos de PHM y Mantenimiento Predictivo}
+
+Resulta revelador observar cómo el Prognostics and Health Management (PHM) ha evolucionado desde un conjunto de técnicas aisladas hasta convertirse en un paradigma integral de mantenimiento. Aunque los enfoques tradicionales basados en mantenimiento correctivo o preventivo por tiempo han aportado robustez durante décadas, tienden a generar costos innecesarios y downtime evitable.
+
+Particularmente llamativo es el hecho de que los sistemas modernos incorporan monitoreo en tiempo real, diagnóstico de fallos y estimación de vida útil remanente (RUL). Una ontología formal para PHM en aviónica espacial, como la propuesta por Halvorson et al., ayuda a estandarizar conceptos y facilita la interoperabilidad entre sensores, algoritmos y sistemas de decisión \cite{Halvorson2022}.
+
+En muchos casos estudiados, no obstante, cabe matizar que la precisión del pronóstico depende fuertemente de la calidad de los datos históricos y de la capacidad de los modelos para manejar incertidumbre ambiental.
+
+\subsection{2.2 Aplicaciones en Sistemas Espaciales}
+
+Uno de los desafíos persistentes al trasladar PHM a entornos espaciales radica en las condiciones extremas de operación. Temperaturas fluctuantes, radiación y vacío imponen requisitos únicos que limitan el uso directo de soluciones terrestres.
+
+En plataformas orbitales y hábitats, los sistemas PHM han demostrado utilidad en el monitoreo de baterías, paneles solares, mecanismos de despliegue y sistemas térmicos. Sin embargo, la mayoría de implementaciones actuales operan todavía en niveles de autonomía bajos o media, donde la confirmación humana sigue siendo obligatoria antes de ejecutar acciones críticas.
+
+\begin{table}[t]
+\centering
+\caption{Comparativa de enfoques de mantenimiento en sistemas espaciales}
+\label{tab:comparativa_mantenimiento}
+\begin{tabular}{lccc}
+\hline
+\textbf{Enfoque} & \textbf{Nivel de Autonomía} & \textbf{Vida Útil Extensión} & \textbf{Dependencia Humana} \\
+\hline
+Correctivo Reactivo & Bajo & Mínima & Muy Alta \\
+Preventivo por Tiempo & Medio & Moderada & Alta \\
+Predictivo (PHM) & Alto & Significativa & Baja \\
+Autónomo Integrado & Muy Alto & $>$40\% & Mínima \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{2.3 Avances en Robótica Autónoma}
+
+Lejos de ser un asunto resuelto, la robótica de mantenimiento en órbita ha experimentado avances notables en los últimos años. Revisiones exhaustivas destacan el progreso en manipuladores autónomos capaces de realizar tareas de inspección, reparación y ensamblaje en órbita \cite{Fallahiarezoodar2025}.
+
+Plataformas como Astrobee en la ISS o los proyectos de On-Orbit Servicing (OOS) demuestran capacidades de navegación relativa, agarre y manipulación bajo condiciones de microgravedad. Estas tecnologías abren la puerta a estrategias de mantenimiento autónomo que combinan percepción avanzada, planificación de tareas y control adaptativo.
+
+No obstante, persisten limitaciones importantes en cuanto a destreza fina, tolerancia a fallos inesperados y capacidad para operar durante periodos prolongados sin supervisión. La integración de estos sistemas con frameworks PHM representa uno de los frentes más prometedores para alcanzar verdadera autosuficiencia en misiones remotas.
+
+Los antecedentes aquí revisados establecen el punto de partida técnico necesario para comprender las propuestas arquitectónicas que se desarrollan en las siguientes secciones.

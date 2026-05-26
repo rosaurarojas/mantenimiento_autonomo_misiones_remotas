@@ -1,0 +1,37 @@
+\section{Metodologías de Mantenimiento Autónomo}
+
+\subsection{3.1 Arquitecturas Basadas en Sensores y Digital Twins}
+
+Resulta particularmente llamativo cómo la integración de sensores embebidos con gemelos digitales ha transformado el mantenimiento de sistemas complejos. Aunque los enfoques tradicionales dependían de inspecciones periódicas, las arquitecturas modernas crean réplicas virtuales que evolucionan en paralelo al sistema físico, permitiendo simular escenarios de degradación antes de que ocurran en la realidad.
+
+Estudios sobre hábitats de espacio profundo destacan la importancia de un monitoreo continuo y fault management autónomo que combine datos de múltiples sensores con modelos predictivos \cite{Zaccarine2024}. Estos sistemas capturan parámetros críticos como vibración, temperatura, voltaje y corrientes, alimentando continuamente el gemelo digital.
+
+Un modelo simplificado de degradación para estimación de Remaining Useful Life (RUL) se expresa frecuentemente como:
+\begin{equation}
+RUL(t) = T_f - t \quad \text{s.t.} \quad \mathbb{E}[D(T_f) \mid \mathbf{x}(t)] = \lambda
+\label{eq:rul_degradacion}
+\end{equation}
+donde \(D(\cdot)\) representa la función de degradación, \(\mathbf{x}(t)\) el vector de características y \(\lambda\) el umbral de fallo.
+
+\subsection{3.2 Aprendizaje Federado y Edge AI}
+
+Uno de los desafíos persistentes al implementar mantenimiento predictivo en entornos remotos radica en el equilibrio entre precisión y privacidad de datos. El aprendizaje federado emerge como una solución elegante, permitiendo que múltiples nodos (satélites, hábitats o rovers) entrenen modelos colaborativamente sin compartir datos crudos.
+
+Frameworks recientes aplicados a baterías satelitales demuestran que esta aproximación no solo preserva la confidencialidad, sino que mejora la generalización de los modelos bajo condiciones operativas variadas \cite{Adel2026}. Al procesar datos en el edge con algoritmos de IA ligera, los sistemas pueden detectar anomalías y pronosticar fallos con latencia mínima, algo crítico cuando los retardos de comunicación son prohibitivos.
+
+Lejos de ser una tecnología madura para todos los escenarios, el aprendizaje federado tiende a mostrar mayor robustez en flotas homogéneas, aunque requiere mecanismos adicionales de agregación segura y detección de nodos maliciosos o desviados.
+
+\subsection{3.3 Estándares NASA e IEEE}
+
+Particularmente instructivo resulta examinar cómo los estándares institucionales están evolucionando para acompañar estas nuevas capacidades. La NASA ha impulsado frameworks de autonomía que integran PHM dentro de operaciones de misión, enfatizando la capacidad de los sistemas para gestionar su propia salud sin intervención constante \cite{Zaccarine2024}.
+
+Por su parte, estándares IEEE relacionados con sistemas ciberfísicos y mantenimiento predictivo proporcionan guías para la interoperabilidad de sensores, formatos de datos y métricas de desempeño. La combinación de estos marcos permite estructurar flujos operativos completos que van desde la adquisición de datos hasta la ejecución autónoma de acciones de mantenimiento.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig2.png}
+\caption{Flujo general de un sistema PHM para mantenimiento autónomo, ilustrando las etapas de monitoreo, diagnóstico, pronóstico y toma de decisiones.}
+\label{fig:flujo_phm}
+\end{figure}
+
+Aunque estos estándares ofrecen una base sólida, cabe matizar que su aplicación en misiones de muy larga duración todavía enfrenta desafíos relacionados con la validación en entornos reales y la adaptación a tecnologías emergentes de IA. Esta sección establece las bases metodológicas necesarias para comprender la arquitectura propuesta que se detalla a continuación.
